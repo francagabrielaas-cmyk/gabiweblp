@@ -1,0 +1,37 @@
+{
+  "name": "landing-page-gabriela",
+  "version": "1.0.0",
+  "description": "Landing page moderna e responsiva desenvolvida com HTML5, CSS3 e JavaScript vanilla",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "dev": "npx live-server .",
+    "build": "echo 'Build completed - static files ready for deployment'",
+    "deploy": "echo 'Ready for deployment to GitHub Pages, Vercel, or Netlify'"
+  },
+  "keywords": [
+    "landing-page",
+    "portfolio",
+    "frontend",
+    "html5",
+    "css3",
+    "javascript",
+    "responsive",
+    "modern"
+  ],
+  "author": "Gabriela",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/seu-usuario/landing-page-gabriela.git"
+  },
+  "homepage": "https://seu-usuario.github.io/landing-page-gabriela",
+  "devDependencies": {
+    "live-server": "^1.2.2",
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
+
